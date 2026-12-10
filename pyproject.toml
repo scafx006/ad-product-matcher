@@ -1,0 +1,9 @@
+[project]
+name = "ad-product-matcher"
+version = "0.1.0"
+description = "Match competitor ad landing pages to products in our catalog, with human approval."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
